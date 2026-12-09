@@ -1,5 +1,5 @@
 ---
-name: jawi-skill
+name: malay-jawi-skill
 description: Use when the user asks to write, convert, transliterate, or "jawikan" Malay text into Jawi, including mixed Malay-English text, proper nouns, Arabic loanwords, or cases where standard DBP/PUEJBMD spelling matters.
 ---
 
