@@ -23,7 +23,7 @@ To request permission or report misuse, contact:
 founder@rintislogic.com
 ```
 
-Scope: installing this skill unmodified and using it with your own AI assistant to write Malay in Jawi is permitted. The notice below covers copying, modifying, rebranding, redistributing, reselling or republishing this skill or any version derived from it.
+Scope: installing this skill unmodified and using it with your own AI assistant to write Malay in Jawi is permitted. The notice above covers copying, modifying, rebranding, redistributing, reselling or republishing this skill or any version derived from it.
 
 # Malay Jawi Skill — notes for AI agents
 
